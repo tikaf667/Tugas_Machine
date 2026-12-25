@@ -1,6 +1,6 @@
 """Latih 3 model (GridSearchCV), pilih terbaik berdasarkan recall lalu F1, simpan ke .pkl.
 Jalankan sekali:  python train_model.py
-Penulis: Bagas Pratama (202343500161)"""
+Penulis: Tika Febrianti (202343500197)"""
 import json
 import joblib
 import numpy as np
